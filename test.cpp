@@ -10,8 +10,13 @@ int main(){
 	std::cout<<"Hello World"<<std::endl;
 	std::cout<<"Hello World"<<std::endl;
 	getchar();
+<<<<<<< HEAD
 	getchar();
 	getchar();
+=======
+	std::cout<<"Hello World"<<std::endl;
+	std::cout<<"Hello World"<<std::endl;
+>>>>>>> dev2
 
 
 
