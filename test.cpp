@@ -11,6 +11,7 @@ int main(){
 	std::cout<<"Hello World"<<std::endl;
 	getchar();
 	std::cout<<"Hello World"<<std::endl;
+	std::cout<<"Hello World"<<std::endl;
 
 
 
